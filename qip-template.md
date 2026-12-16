@@ -13,6 +13,9 @@ replaces: <QIP number(s),> (optional)
 superseded_by: <QIP number(s), URI> (optional)
 ---
 
+> [!NOTE]
+> QRL Improvement Proposals (QIPs) are on hold until QRL 2.0 is released. Progress on that can be tracked on our [roadmap](https://www.theqrl.org/roadmap). Discussions on various ideas and potential future proposals can be had over in [GitHub Discussions](https://github.com/orgs/theQRL/discussions) in the meantime.
+
 This is the suggested template for new QIPs which is modeled closely after the Bitcoin Improvement Proposals (BIPs) and Ethereum Improvement Proposals (EIPs).
 
 - To get started, see the [workflow document](qip-workflow.md).
