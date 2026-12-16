@@ -1,3 +1,7 @@
+> QRL Improvement Proposals (QIPs) are on hold until QRL 2.0 is released. Progress on that can be tracked on our [roadmap](https://www.theqrl.org/roadmap).
+> 
+> Discussions on various ideas and potential future proposals can be had over in [GitHub Discussions](https://github.com/orgs/theQRL/discussions) in the meantime.
+
 # QRL improvement proposals (QIPs)
 
 The QRL Improvement Proposals (QIPs) repository handles proposals to improve the QRL core protocol and other layers that effects most or all QRL technical implementations. 
